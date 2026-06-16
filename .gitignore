@@ -1,0 +1,22 @@
+# Build artifacts
+[Bb]in/
+[Oo]bj/
+
+# IDE and user-specific files
+.vs/
+.vscode/
+.idea/
+*.user
+*.rsuser
+*.suo
+
+# Local tooling/output
+.codex-build/
+
+# ASP.NET local secrets/keys
+**/.keys/
+PerfumeShop.Api/appsettings.Development.json
+
+# OS noise
+Thumbs.db
+Desktop.ini
